@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import { PasswordOptions } from "./components/passwordOptions";
 import { PasswordOutput } from "./components/passwordOutput";
 import { StrengthMeter } from "./components/strengthMeter";
-import "./styles/dashboard.css";
+import "./styles/dashBoard.css";
 import type { CharOptionKey, PasswordOptionsState } from "./types/password";
 import { generatePassword } from "./utils/passwordGenerator";
 import { evaluateStrength } from "./utils/passwordStrength";
